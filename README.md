@@ -13,7 +13,7 @@ The scene recreates a photo of a work desk: a monitor on an L-shaped stand, a ke
 **Files in this repository:**
 
 - The 3D scene ZIP folder: the Visual Studio project, source code, shaders, textures, and the compiled EXE
-- `Dimaano 7-1 Design Decisions.docx`: my write-up of the design and development choices
+- `Module Seven Design Decisions .docx`: my write-up of the design and development choices
 
 ## Reflection
 
